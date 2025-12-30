@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bacchanal Storm | Pretty Mas Trinidad Carnival</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+header {
+  background: #000;
+  color: white;
+  padding: 2.5rem;
+  text-align: center;
+  border-bottom: 6px solid #c9a227;
+}
+
+header h1 {
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+}
+
+nav a {
+  color: #c9a227;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1615996001375-c7ef13294436");
+  background-size: cover;
+  background-position: center;
+  padding: 7rem 2rem;
+  text-align: center;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  text-shadow: 3px 3px 6px #000;
+}
+
+.notice {
+  background: #c9a227;
+  color: #000;
+  text-align: center;
+  padding: 1rem;
+  font-weight: bold;
+}
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 4rem 2rem;
+}
+
+.band-section {
+  margin-bottom: 5rem;
+}
+
+.shop {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  margin-top: 2rem;
+}
+
+.item {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.item img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* SECTION COLORS */
+.ashka h2, .ashka button { color: #5a2a6d; }
+.ashka button { background: #5a2a6d; }
+
+.moko h2, .moko button { color: #f4c430; }
+.moko button { background: #f4c430; color: #000; }
+
+.django h2, .django button { color: #c1121f; }
+.django button { background: #c1121f; }
+
+.zuru h2, .zuru button { color: #046307; }
+.zuru button { background: #046307; }
+
+button {
+  border: none;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.register {
+  text-align: center;
+}
+
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>BACCHANAL STORM</h1>
+  <p>Pretty Mas • Trinidad Carnival • Limited Section Costumes</p>
+  <nav>
+    <a href="#ashka">ASHKA</a>
+    <a href="#moko">MOKO</a>
+    <a href="#django">DJANGO</a>
+    <a href="#zuru">ZURU</a>
+    <a href="#register">REGISTER</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Pretty Mas Is the Art</h2>
+  <p>Choose your section. Play mas with intention.</p>
+</div>
+
+<div class="notice">
+  ⚠️ LIMITED COSTUMES • COLLECTION IN TRINIDAD ONLY • REGISTRATION REQUIRED
+</div>
+
+<section id="ashka" class="band-section ashka">
+  <h2>ASHKA</h2>
+  <p>Fire. Seduction. Unapologetic power.</p>
+  <div class="shop">
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1520975922284-87f72b2a16c1">
+      <h3>Frontline Costume</h3>
+      <p>$380.00</p>
+      <button onclick="location.href='#register'">Register for ASHKA</button>
+    </div>
+  </div>
+</section>
+
+<section id="moko" class="band-section moko">
+  <h2>MOKO</h2>
+  <p>Spirit. Height. Grace in motion.</p>
+  <div class="shop">
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1615996001375-c7ef13294436">
+      <h3>Midline Costume</h3>
+      <p>$300.00</p>
+      <button onclick="location.href='#register'">Register for MOKO</button>
+    </div>
+  </div>
+</section>
+
+<section id="django" class="band-section django">
+  <h2>DJANGO</h2>
+  <p>Strength. Edge. Rebel energy.</p>
+  <div class="shop">
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1544717305-996b815c338c">
+      <h3>Midline Costume</h3>
+      <p>$280.00</p>
+      <button onclick="location.href='#register'">Register for DJANGO</button>
+    </div>
+  </div>
+</section>
+
+<section id="zuru" class="band-section zuru">
+  <h2>ZURU</h2>
+  <p>Nature. Flow. Earth-born beauty.</p>
+  <div class="shop">
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90">
+      <h3>Monday Wear</h3>
+      <p>$160.00</p>
+      <button onclick="location.href='#register'">Register for ZURU</button>
+    </div>
+  </div>
+</section>
+
+<section id="register" class="register">
+  <h2>Register for the Band</h2>
+  <p>
+    Complete registration to secure your section and costume.
+    Confirmation, payment, and collection details will be sent after approval.
+  </p>
+  <button onclick="window.open('PASTE_GOOGLE_FORM_LINK_HERE','_blank')">
+    Register Now
+  </button>
+</section>
+
+<footer>
+  <p>© 2025 Bacchanal Storm | Pretty Mas Trinidad Carnival</p>
+</footer>
+
+</body>
+</html>
